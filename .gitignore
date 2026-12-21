@@ -1,0 +1,72 @@
+# ROS 2 / Colcon generated files
+build/
+install/
+log/
+.colcon/
+test_results/
+
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+
+# C / C++ / CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Testing/
+
+*.o
+*.a
+*.so
+*.so.*
+
+
+# ROS 2 and simulation runtime data
+.ros/
+.gazebo/
+
+# ROS bags and recorded datasets
+*.bag
+*.db3
+*.mcap
+rosbag2_*/
+
+
+# Logs
+*.log
+
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
