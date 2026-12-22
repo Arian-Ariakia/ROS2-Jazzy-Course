@@ -7,7 +7,7 @@ class MyNode(Node):
     def __init__(self, name):
         super().__init__(name)
 
-        self.get_logger().info(f"Node {name} has been initilized!!")
+        self.get_logger().info(f"Node -{name}- has been initilized!!")
 
         self.counter_ = 0
         self.timer_ = self.create_timer(1.0, self.timer_callback_)

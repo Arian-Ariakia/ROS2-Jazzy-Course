@@ -22,6 +22,10 @@ setup(
         ],
     },
     entry_points={
-        "console_scripts": ["starter_node = basics_py.starter_node:main"],
+        "console_scripts": [
+            "starter_node = basics_py.starter_node:main",
+            "sensor = basics_py.sensor:main",
+            "monitor = basics_py.monitor:main",
+        ],
     },
 )
