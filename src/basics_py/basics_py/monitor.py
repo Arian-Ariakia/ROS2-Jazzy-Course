@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import rclpy
 from rclpy.node import Node
-from std_msgs.msg import Float32
+from basics_interfaces.msg import SensorReading
 
 
 class Monitor(Node):
@@ -9,12 +9,12 @@ class Monitor(Node):
         super().__init__(name)
 
         self.subscriber_ = self.create_subscription(
-            Float32, "temperature", self.recieve_temp, 10
+            SensorReading, "temperature", self.recieve_temp, 10
         )
         self.get_logger().info(f"Node -{name}- has been initilized!!")
 
     def recieve_temp(self, msg):
-        self.get_logger().info(f"Recieved: {msg.data:.2f}")
+        self.get_logger().info(f"Recieved by {msg.sensor_id}: {msg.reading:.2f}")
 
 
 def main(args=None):

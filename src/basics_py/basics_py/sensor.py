@@ -1,24 +1,26 @@
 #!/usr/bin/env python3
 import rclpy
 from rclpy.node import Node
-from std_msgs.msg import Float32
+from basics_interfaces.msg import SensorReading
 
 
 class Sensor(Node):
     def __init__(self, name):
         super().__init__(name)
 
-        self.publisher_ = self.create_publisher(Float32, "temperature", 10)
+        self.publisher_ = self.create_publisher(SensorReading, "temperature", 10)
         self.get_logger().info(f"Node -{name}- has been initilized!!")
 
         self.period_ = 0.7
         self.timer_ = self.create_timer(self.period_, self.publish_temp)
 
     def publish_temp(self):
-        msg = Float32()
-        msg.data = 27.05
+        msg = SensorReading()
+        msg.reading = 27.05
+        msg.sensor_id = "Sensor_01"
+        msg.valid = True
         self.publisher_.publish(msg)
-        self.get_logger().info(f"Temperature: {msg.data:.2f} C")
+        self.get_logger().info(f"Temperature: {msg.reading:.2f} C")
 
 
 def main(args=None):
