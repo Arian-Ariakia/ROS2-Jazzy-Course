@@ -14,7 +14,7 @@ class Monitor(Node):
         self.get_logger().info(f"Node -{name}- has been initilized!!")
 
     def recieve_temp(self, msg):
-        self.get_logger().info(f"Recieved by {msg.sensor_id}: {msg.reading:.2f}")
+        self.get_logger().info(f"Measured by {msg.sensor_id}: {msg.reading:.2f}")
 
 
 def main(args=None):
