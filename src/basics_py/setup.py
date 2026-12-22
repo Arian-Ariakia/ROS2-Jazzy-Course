@@ -26,6 +26,9 @@ setup(
             "starter_node = basics_py.starter_node:main",
             "sensor = basics_py.sensor:main",
             "monitor = basics_py.monitor:main",
+            "calculator = basics_py.calculator:main",
+            "user_simple = basics_py.user_simple:main",
+            "user_oop = basics_py.user_oop:main",
         ],
     },
 )
