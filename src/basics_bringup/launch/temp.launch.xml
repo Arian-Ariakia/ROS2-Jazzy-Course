@@ -1,0 +1,14 @@
+<launch>
+    <node pkg="basics_py" exec="monitor" name="my_screen" namespace="robot_1">
+        <remap from="temperature" to="temp"/>
+    </node>
+    <node pkg="basics_py" exec="sensor" namespace="robot_1">
+        <remap from="temperature" to="temp"/>
+        <param from="$(find-pkg-share basics_bringup)/config/temp_params.yaml"/>
+    </node>
+
+    <node pkg="basics_py" exec="sensor" name="sensor_2">
+        <remap from="temperature" to="temp"/>
+        <param from="$(find-pkg-share basics_bringup)/config/temp_params.yaml"/>
+    </node>
+</launch>

@@ -1,0 +1,9 @@
+sensor:
+  ros__parameters:
+    id: "Sensor_10"
+    ts: 2.5
+    
+sensor_2:
+  ros__parameters:
+    id: "Sensor_20"
+    ts: 2.0
