@@ -71,6 +71,11 @@ ros2 launch basics_bringup temp.launch.xml
 | ⚙️ | **Parameters** | Configuring nodes using parameters |
 | 🚀 | **Launch Files** | Launching and configuring multiple nodes |
 
+## 🧩 Examples
+
+- 🤖 **Simplified Robotic Grippers**
+- 🐢 **Turtle Catching Game**
+
 ## 👨‍🏫 Course Information
 
 <div align="center">
@@ -89,7 +94,7 @@ These materials were prepared for educational use as part of the Robotics course
 
 <div align="center">
 
-*Learning ROS 2 through practical implementation.*
+*Learning ROS 2 through practical examples.*
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:22314E,100:8B1E3F&height=110&section=footer" />
 
