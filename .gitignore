@@ -70,3 +70,6 @@ Thumbs.db
 .env.*
 !.env.example
 
+src/turtle_catch_py
+src/turtle_catch_interfaces
+
