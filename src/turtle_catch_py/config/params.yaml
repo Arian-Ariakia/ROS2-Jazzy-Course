@@ -1,0 +1,8 @@
+spawner:
+  ros__parameters:
+    turtle_names: "turtle_"
+    spawn_freq: 1.2
+
+controller:
+  ros__parameters:
+    closest_first: True
